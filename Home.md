@@ -1,0 +1,2 @@
+Welcome to the verifier wiki!
+[![Build and Deploy](https://github.com/10208612/verifier/actions/workflows/main.yml/badge.svg)](https://github.com/10208612/verifier/actions/workflows/main.yml)https://www.paypal.me/DArjonaCenturion
